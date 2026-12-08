@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <circle cx="40" cy="40" r="38" fill="#fce8ef" stroke="#cd2175" stroke-width="4"/>
+  <text x="40" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="14" fill="#e83e91">tinta</text>
+  <text x="40" y="46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="13.5" fill="#e83e91">papel</text>
+  <text x="40" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="13.5" fill="#cd2175">&amp; co</text>
+  <path d="M13 24l2-4 2 4 4 2-4 2-2 4-2-4-4-2z" fill="#e83e91"/>
+  <path d="M64 52l1.8-3.5 1.8 3.5 3.5 1.8-3.5 1.8-1.8 3.5-1.8-3.5-3.5-1.8z" fill="#e83e91"/>
+  <path d="M64 22c1.5-2 4.5-1 4.5 1.5 0 2.5-4.5 5-4.5 5s-4.5-2.5-4.5-5c0-2.5 3-3.5 4.5-1.5z" fill="#cd2175"/>
+</svg>
