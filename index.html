@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tinta, Papel & Co. — Marca creativa dedicada al diseño y elaboración de papelería personalizada: libretas, agendas, stickers, tarjetas y detalles con significado.">
+  <title>Tinta, Papel &amp; Co. | Papelería Creativa y Personalizada</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+  <link rel="shortcut icon" type="image/svg+xml" href="favicon.svg?v=2">
+
+  <!-- Tipografía Montserrat (principal) + Playfair Display (acentos editoriales de portada) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,600&family=Playfair+Display:ital,wght@0,600;1,500;1,700&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Barra superior de anuncio -->
+  <div class="top-promo-bar" role="region" aria-label="Anuncio de la marca">
+    <p>✨ Papelería creativa y personalizada hecha con amor &bull; Síguenos en <a href="https://www.instagram.com/tintapapel.yco" target="_blank" rel="noopener noreferrer">@tintapapel.yco</a> ✨</p>
+  </div>
+
+  <!-- ==========================================
+       HEADER — IDENTIDAD TINTA, PAPEL & CO.
+       ========================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-container">
+
+      <!-- Logotipo circular fiel a la marca -->
+      <a href="#inicio" class="brand-logo" aria-label="Tinta, Papel & Co. - Ir al inicio">
+        <span class="brand-badge-circle" aria-hidden="true">
+          <svg viewBox="0 0 80 80" width="46" height="46" fill="none">
+            <circle cx="40" cy="40" r="38" fill="#fce8ef" stroke="#cd2175" stroke-width="2.5"/>
+            <text x="40" y="30" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="900" font-size="14" fill="#e83e91">tinta</text>
+            <text x="40" y="45" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="900" font-size="13.5" fill="#e83e91">papel</text>
+            <text x="40" y="61" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="900" font-size="13.5" fill="#cd2175">&amp; co</text>
+            <path d="M13 24l2-4 2 4 4 2-4 2-2 4-2-4-4-2z" fill="#e83e91"/>
+            <path d="M64 52l1.8-3.5 1.8 3.5 3.5 1.8-3.5 1.8-1.8 3.5-1.8-3.5-3.5-1.8z" fill="#e83e91"/>
+            <path d="M64 22c1.5-2 4.5-1 4.5 1.5 0 2.5-4.5 5-4.5 5s-4.5-2.5-4.5-5c0-2.5 3-3.5 4.5-1.5z" fill="#cd2175"/>
+          </svg>
+        </span>
+        <span class="brand-name-stack">
+          <span class="brand-title">Tinta, Papel &amp; Co.</span>
+          <span class="brand-tagline">Papelería Creativa</span>
+        </span>
+      </a>
+
+      <!-- Navegación principal según Sitemap -->
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#inicio" class="nav-pill active">Inicio</a></li>
+          <li class="nav-item"><a href="#nosotros" class="nav-pill">Nosotros</a></li>
+          <li class="nav-item"><a href="#productos" class="nav-pill">Productos</a></li>
+          <li class="nav-item"><a href="#catalogo" class="nav-pill">Catálogo</a></li>
+          <li class="nav-item"><a href="#blog" class="nav-pill">Blog</a></li>
+          <li class="nav-item"><a href="#contacto" class="nav-pill">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Acciones: Buscador, Mi Pedido y Menú Móvil -->
+      <div class="header-actions">
+        <button type="button" class="action-btn search-trigger" id="searchBtn" aria-label="Buscar productos" title="Buscar productos">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="action-btn cart-trigger" id="cartBtn" aria-label="Abrir mi pedido" title="Ver mi pedido">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="action-btn hamburger-btn" id="hamburgerBtn" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mainNav">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Barra desplegable de búsqueda -->
+    <div class="search-drawer" id="searchDrawer" aria-hidden="true">
+      <div class="search-drawer-inner">
+        <label for="searchInput" class="visually-hidden">Buscar productos de papelería</label>
+        <div class="search-pill-wrap">
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="#cd2175" stroke-width="2.2" fill="none">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="searchInput" class="search-input" placeholder="Buscar productos... (libretas, agendas, stickers, tote bags)" autocomplete="off">
+        </div>
+        <button type="button" class="close-search-btn" id="closeSearchBtn" aria-label="Cerrar búsqueda">&times;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         SECCIÓN 1: HERO CREATIVO & 3 CATEGORÍAS ESTRELLA
+         ========================================== -->
+    <section class="hero-stationery-section" id="inicio">
+      <!-- Decoración orgánica tipo onda inspirada en la presentación -->
+      <div class="hero-wave-decor" aria-hidden="true"></div>
+
+      <div class="container hero-grid-layout">
+        <!-- Columna izquierda: Titular editorial + CTAs + Botones secundarios -->
+        <div class="hero-content-col">
+          <span class="hero-kicker-pill animate-fade-in-up">✦ Papelería hecha con creatividad</span>
+
+          <h1 class="hero-main-heading animate-fade-in-up">
+            <span class="heading-bold">IDEAS EN PAPEL</span>
+            <span class="heading-bold">CON ESTILO</span>
+            <span class="heading-script">y significado</span>
+          </h1>
+
+          <p class="hero-desc animate-fade-in-up">
+            En <strong>Tinta, Papel &amp; Co.</strong> transformamos ideas en artículos de papelería únicos y personalizados: cuadernos, agendas, stickers, tarjetas y detalles creativos pensados para ti o tu emprendimiento.
+          </p>
+
+          <!-- Botones primarios del sistema de componentes -->
+          <div class="hero-cta-group animate-fade-in-up">
+            <a href="#productos" class="btn-pill-primary">Comprar ahora</a>
+            <a href="#catalogo" class="btn-pill-outline">Ver productos</a>
+          </div>
+
+          <!-- Botones secundarios de categoría -->
+          <div class="hero-quick-categories animate-fade-in-up" aria-label="Accesos rápidos por categoría">
+            <span class="quick-label">Categorías:</span>
+            <button type="button" class="btn-pill-secondary quick-filter-btn" data-go-filter="papeleria">Papelería</button>
+            <button type="button" class="btn-pill-secondary quick-filter-btn" data-go-filter="cuadernos">Cuadernos</button>
+            <button type="button" class="btn-pill-secondary quick-filter-btn" data-go-filter="accesorios">Accesorios</button>
+            <button type="button" class="btn-pill-secondary quick-filter-btn" data-go-filter="regalos">Regalos</button>
+          </div>
+        </div>
+
+        <!-- Columna derecha: Vitrina visual interactiva con etiqueta flotante -->
+        <div class="hero-visual-col animate-fade-in-up">
+          <div class="hero-showcase-frame">
+            <span class="hero-floating-stamp">100% Personalizado</span>
+            <div class="hero-slider" id="heroSlider">
+              <figure class="hero-slide active">
+                <img src="imagenes/tote-tinta-papel.jpg" alt="Tote bags rosadas ilustradas de Tinta, Papel & Co.">
+                <figcaption class="slide-caption">Tote Bags Ilustradas &bull; Edición @tintapapel.yco</figcaption>
+              </figure>
+              <figure class="hero-slide">
+                <img src="imagenes/agenda-personalizada.jpg" alt="Agenda 2026 personalizada con espiral metálico y portada collage">
+                <figcaption class="slide-caption">Agendas &amp; Libretas 2026 &bull; Hechas a tu estilo</figcaption>
+              </figure>
+              <figure class="hero-slide">
+                <img src="imagenes/stickers-tarjetas.jpg" alt="Stickers troquelados y tarjetas de agradecimiento personalizadas">
+                <figcaption class="slide-caption">Stickers &amp; Tarjetas &bull; Packaging para tu marca</figcaption>
+              </figure>
+            </div>
+
+            <button type="button" class="slider-arrow slider-prev" id="heroPrev" aria-label="Imagen anterior">&#10094;</button>
+            <button type="button" class="slider-arrow slider-next" id="heroNext" aria-label="Imagen siguiente">&#10095;</button>
+          </div>
+
+          <div class="media-dots" role="tablist" aria-label="Diapositivas destacadas">
+            <button type="button" class="dot active" data-slide="0" aria-label="Mostrar Tote Bags"></button>
+            <button type="button" class="dot" data-slide="1" aria-label="Mostrar Agendas"></button>
+            <button type="button" class="dot" data-slide="2" aria-label="Mostrar Stickers"></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fila inferior de 3 Tarjetas de Categoría Estrella -->
+      <div class="container hero-categories-strip">
+        <div class="categories-three-grid">
+          <article class="cat-stationery-card animate-card">
+            <div class="cat-media-box foto-tour" tabindex="0">
+              <img src="imagenes/agenda-personalizada.jpg" alt="Cuadernos, Libretas y Agendas personalizadas" loading="lazy">
+            </div>
+            <div class="cat-card-info">
+              <div>
+                <span class="cat-mini-tag">Organización</span>
+                <h2 class="cat-title">Cuadernos y Agendas</h2>
+              </div>
+              <button type="button" class="btn-pill-secondary quick-filter-btn" data-go-filter="cuadernos">Ver más</button>
+            </div>
+          </article>
+
+          <article class="cat-stationery-card animate-card">
+            <div class="cat-media-box foto-tour" tabindex="0">
+              <img src="imagenes/tarjetas-emprendimiento.jpg" alt="Tarjetas de agradecimiento y stickers para emprendimientos" loading="lazy">
+            </div>
+            <div class="cat-card-info">
+              <div>
+                <span class="cat-mini-tag">Identidad visual</span>
+                <h2 class="cat-title">Tarjetas y Etiquetas</h2>
+              </div>
+              <button type="button" class="btn-pill-secondary quick-filter-btn" data-go-filter="papeleria">Ver más</button>
+            </div>
+          </article>
+
+          <article class="cat-stationery-card animate-card">
+            <div class="cat-media-box foto-tour" tabindex="0">
+              <img src="imagenes/regalo-detalle-mama.jpg" alt="Detalles creativos y regalos personalizados" loading="lazy">
+            </div>
+            <div class="cat-card-info">
+              <div>
+                <span class="cat-mini-tag">Fechas especiales</span>
+                <h2 class="cat-title">Detalles y Regalos</h2>
+              </div>
+              <button type="button" class="btn-pill-secondary quick-filter-btn" data-go-filter="regalos">Ver más</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN 2: NOSOTROS (QUIÉNES SOMOS & PROPUESTA)
+         ========================================== -->
+    <section class="nosotros-section" id="nosotros">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">Esencia de la marca</span>
+          <h2 class="section-title">NOSOTROS</h2>
+          <p class="section-subtitle">Creatividad, estilo y funcionalidad en cada pieza de papel.</p>
+        </div>
+
+        <div class="nosotros-layout">
+          <div class="nosotros-collage-col animate-card">
+            <div class="collage-grid">
+              <div class="collage-main-photo foto-tour" tabindex="0">
+                <img src="imagenes/tarjetas-emprendimiento.jpg" alt="Tarjetas personalizadas de agradecimiento y stickers de Tinta, Papel & Co." loading="lazy">
+              </div>
+              <div class="collage-side-photo foto-tour" tabindex="0">
+                <img src="imagenes/calendarios-personalizados.jpg" alt="Mini calendarios personalizados con frases positivas" loading="lazy">
+              </div>
+              <div class="collage-stat-card">
+                <span class="stat-number">5 líneas</span>
+                <span class="stat-label">Cuadernos, agendas, papelería, etiquetas y regalos</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="nosotros-info-col animate-card">
+            <div class="info-block-pink">
+              <h3>¿Quiénes somos?</h3>
+              <p>
+                <strong>Tinta, Papel &amp; Co.</strong> es una marca creativa dedicada al diseño y elaboración de productos de papelería, ofreciendo artículos personalizados y detalles que combinan creatividad, estilo y funcionalidad.
+              </p>
+            </div>
+
+            <div class="info-block-pink">
+              <h3>Nuestra propuesta</h3>
+              <p>
+                Transformar ideas en productos de papel únicos, creativos y personalizados, haciendo que cada detalle tenga significado para tu rutina diaria, celebraciones o emprendimiento.
+              </p>
+            </div>
+
+            <div class="audience-box">
+              <h4>Público objetivo</h4>
+              <ul class="audience-chips">
+                <li>Estudiantes</li>
+                <li>Jóvenes creativos</li>
+                <li>Emprendimientos</li>
+                <li>Detalles especiales</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN 3: PRODUCTOS, PACKS & PROMOCIONES
+         ========================================== -->
+    <section class="productos-section" id="productos">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-eyebrow">Favoritos para pedir</span>
+            <h2 class="section-title">PRODUCTOS</h2>
+            <p class="section-subtitle">Artículos personalizados listos para cotizar o sumar a tu pedido.</p>
+          </div>
+          <a href="#catalogo" class="btn-pill-secondary">Ir al catálogo completo &rarr;</a>
+        </div>
+
+        <!-- Tarjetas de producto acordes al sistema de componentes -->
+        <div class="products-cards-grid">
+          <article class="product-card animate-card" data-product-id="libreta-coquette">
+            <div class="product-thumb foto-tour" tabindex="0">
+              <img src="imagenes/agenda-personalizada.jpg" alt="Libretas personalizadas con portada a pedido" loading="lazy">
+              <span class="product-corner-badge">Top ventas</span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-cat-label">Cuadernos</span>
+              <h3 class="product-title">Libretas</h3>
+              <p class="product-price destello-target">S/ 18.00</p>
+              <div class="product-actions">
+                <button type="button" class="btn-card-primary view-product-btn" data-id="libreta-coquette">Ver producto &rsaquo;</button>
+                <button type="button" class="btn-card-add add-cart-btn" data-id="libreta-coquette" aria-label="Agregar Libretas al pedido">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card animate-card" data-product-id="set-creativo">
+            <div class="product-thumb foto-tour" tabindex="0">
+              <img src="imagenes/stickers-tarjetas.jpg" alt="Set creativo de stickers troquelados y tarjetas" loading="lazy">
+              <span class="product-corner-badge">Nuevo</span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-cat-label">Papelería</span>
+              <h3 class="product-title">Set creativo</h3>
+              <p class="product-price destello-target">S/ 25.00</p>
+              <div class="product-actions">
+                <button type="button" class="btn-card-primary view-product-btn" data-id="set-creativo">Ver producto &rsaquo;</button>
+                <button type="button" class="btn-card-add add-cart-btn" data-id="set-creativo" aria-label="Agregar Set creativo al pedido">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card animate-card" data-product-id="agenda-2026">
+            <div class="product-thumb foto-tour" tabindex="0">
+              <img src="imagenes/agenda-personalizada.jpg" alt="Agenda 2026 personalizada con nombre" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <span class="product-cat-label">Cuadernos</span>
+              <h3 class="product-title">Agenda Anillada 2026</h3>
+              <p class="product-price destello-target">S/ 45.00</p>
+              <div class="product-actions">
+                <button type="button" class="btn-card-primary view-product-btn" data-id="agenda-2026">Ver producto &rsaquo;</button>
+                <button type="button" class="btn-card-add add-cart-btn" data-id="agenda-2026" aria-label="Agregar Agenda Anillada al pedido">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card animate-card" data-product-id="tote-ilustrada">
+            <div class="product-thumb foto-tour" tabindex="0">
+              <img src="imagenes/tote-tinta-papel.jpg" alt="Tote bag rosada ilustrada de Tinta, Papel & Co." loading="lazy">
+              <span class="product-corner-badge">Edición limitada</span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-cat-label">Accesorios</span>
+              <h3 class="product-title">Tote Bag Ilustrada</h3>
+              <p class="product-price destello-target">S/ 35.00</p>
+              <div class="product-actions">
+                <button type="button" class="btn-card-primary view-product-btn" data-id="tote-ilustrada">Ver producto &rsaquo;</button>
+                <button type="button" class="btn-card-add add-cart-btn" data-id="tote-ilustrada" aria-label="Agregar Tote Bag Ilustrada al pedido">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card animate-card" data-product-id="pack-emprendedor">
+            <div class="product-thumb foto-tour" tabindex="0">
+              <img src="imagenes/tarjetas-emprendimiento.jpg" alt="Tarjetas de agradecimiento y etiquetas para emprendimientos" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <span class="product-cat-label">Papelería</span>
+              <h3 class="product-title">Tarjetas Emprendimiento</h3>
+              <p class="product-price destello-target">S/ 32.00</p>
+              <div class="product-actions">
+                <button type="button" class="btn-card-primary view-product-btn" data-id="pack-emprendedor">Ver producto &rsaquo;</button>
+                <button type="button" class="btn-card-add add-cart-btn" data-id="pack-emprendedor" aria-label="Agregar Tarjetas Emprendimiento al pedido">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card animate-card" data-product-id="detalle-regalo">
+            <div class="product-thumb foto-tour" tabindex="0">
+              <img src="imagenes/regalo-detalle-mama.jpg" alt="Detalle creativo con tarjeta y accesorio" loading="lazy">
+              <span class="product-corner-badge">Ideal regalo</span>
+            </div>
+            <div class="product-card-body">
+              <span class="product-cat-label">Regalos</span>
+              <h3 class="product-title">Detalle Creativo</h3>
+              <p class="product-price destello-target">S/ 28.00</p>
+              <div class="product-actions">
+                <button type="button" class="btn-card-primary view-product-btn" data-id="detalle-regalo">Ver producto &rsaquo;</button>
+                <button type="button" class="btn-card-add add-cart-btn" data-id="detalle-regalo" aria-label="Agregar Detalle Creativo al pedido">+</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 2 Packs / Promociones Especiales -->
+        <div class="packs-two-grid">
+          <article class="pack-box animate-card">
+            <div class="pack-box-header">
+              <div>
+                <span class="pack-badge">Para clases y organización</span>
+                <h3 class="pack-box-title">Pack Estudiante Creativo</h3>
+              </div>
+              <span class="pack-box-price destello-target">S/ 38.00</span>
+            </div>
+            <p class="pack-box-intro">Ideal para estudiantes y jóvenes creativos que desean llevar su estilo en cada apunte.</p>
+            <ul class="pack-feature-list">
+              <li>• 1 Libreta A5 personalizada con nombre en portada</li>
+              <li>• 1 Planilla de stickers troquelados temáticos</li>
+              <li>• 2 Separadores de página laminados a juego</li>
+            </ul>
+            <a href="#contacto" class="btn-pill-outline btn-full pack-quote-btn" data-pack="Pack Estudiante Creativo (S/ 38.00)">Cotizar Pack</a>
+          </article>
+
+          <article class="pack-box featured-pack animate-card">
+            <div class="pack-box-header">
+              <div>
+                <span class="pack-badge">Emprendimientos &amp; Eventos</span>
+                <h3 class="pack-box-title">Pack Emprendedora &amp; Eventos</h3>
+              </div>
+              <span class="pack-box-price destello-target">S/ 55.00</span>
+            </div>
+            <p class="pack-box-intro">Diseñado para marcas, bodas, quinceañeros o celebraciones que cuidan cada entrega.</p>
+            <ul class="pack-feature-list">
+              <li>• 25 Tarjetas de agradecimiento o invitación personalizadas</li>
+              <li>• 20 Stickers troquelados con logo o temática</li>
+              <li>• 10 Mini calendarios 2027 o tarjetas recuerdo con frase</li>
+            </ul>
+            <a href="#contacto" class="btn-pill-primary btn-full pack-quote-btn" data-pack="Pack Emprendedora & Eventos (S/ 55.00)">Cotizar Pack</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN 4: CATÁLOGO (LAYOUT ASIMÉTRICO + FILTROS CHIP)
+         ========================================== -->
+    <section class="catalogo-section" id="catalogo">
+      <div class="container">
+        <div class="catalogo-header-bar">
+          <div>
+            <span class="section-eyebrow">Proyectos destacados &amp; trabajos realizados</span>
+            <h2 class="section-title">CATÁLOGO CREATIVO</h2>
+            <p class="section-subtitle">Explora nuestra vitrina real y filtra según lo que estás buscando.</p>
+          </div>
+
+          <div class="catalog-search-box">
+            <svg viewBox="0 0 24 24" width="18" height="18" stroke="#cd2175" stroke-width="2.2" fill="none">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="catalogSearchInput" placeholder="Buscar productos..." aria-label="Buscar en el catálogo">
+          </div>
+        </div>
+
+        <!-- Filtros Chip -->
+        <div class="catalog-filter-bar" role="toolbar" aria-label="Filtros del catálogo">
+          <button type="button" class="filter-chip active" data-filtro="todos">Todos</button>
+          <button type="button" class="filter-chip" data-filtro="cuadernos">Cuadernos</button>
+          <button type="button" class="filter-chip" data-filtro="papeleria">Papelería</button>
+          <button type="button" class="filter-chip" data-filtro="accesorios">Accesorios</button>
+          <button type="button" class="filter-chip" data-filtro="regalos">Regalos</button>
+        </div>
+
+        <!-- Diseño asimétrico: Destacada a la izquierda + Cuadrícula a la derecha -->
+        <div class="catalog-asymmetric-layout" id="catalogGrid">
+          <!-- Tarjeta destacada izquierda -->
+          <article class="catalog-featured-card catalog-item animate-card" data-categoria="accesorios regalos" data-title="tote bag ilustrada gato salchicha tinta papel">
+            <div class="featured-img-wrap foto-tour" tabindex="0">
+              <img src="imagenes/tote-tinta-papel.jpg" alt="Tote bags ilustradas personalizadas de Tinta, Papel & Co." loading="lazy">
+              <span class="catalog-tag destello-target">Proyecto Destacado</span>
+            </div>
+            <div class="featured-info">
+              <h3 class="destello-target">Tote Bags Ilustradas</h3>
+              <p>Bolsas reutilizables en tonos rosados con ilustraciones originales de la marca. Ideales para llevar tus cuadernos y pedidos con mucho estilo.</p>
+              <button type="button" class="btn-pill-primary view-product-btn" data-id="tote-ilustrada">Ver detalles del producto</button>
+            </div>
+          </article>
+
+          <!-- Cuadrícula de trabajos realizados a la derecha -->
+          <div class="catalog-mini-grid">
+            <article class="catalog-item animate-card" data-categoria="cuadernos" data-title="agenda 2026 abigail libreta anillada hello kitty">
+              <div class="catalog-img-wrap foto-tour" tabindex="0">
+                <img src="imagenes/agenda-personalizada.jpg" alt="Agenda 2026 personalizada con espiral" loading="lazy">
+                <span class="catalog-tag destello-target">Cuadernos</span>
+              </div>
+              <div class="catalog-item-info">
+                <h3>Agendas &amp; Libretas 2026</h3>
+                <p>Tapas duras laminadas, anillado metálico y nombre personalizado.</p>
+              </div>
+            </article>
+
+            <article class="catalog-item animate-card" data-categoria="papeleria" data-title="stickers troquelados tarjetas gracias por elegirnos">
+              <div class="catalog-img-wrap foto-tour" tabindex="0">
+                <img src="imagenes/stickers-tarjetas.jpg" alt="Stickers troquelados y tarjetas de agradecimiento" loading="lazy">
+                <span class="catalog-tag destello-target">Papelería</span>
+              </div>
+              <div class="catalog-item-info">
+                <h3>Stickers &amp; Tarjetas</h3>
+                <p>Corte personalizado y tarjetitas "Gracias por elegirnos" a todo color.</p>
+              </div>
+            </article>
+
+            <article class="catalog-item animate-card" data-categoria="papeleria" data-title="tarjetas hola llegue me etiquetas emprendimiento">
+              <div class="catalog-img-wrap foto-tour" tabindex="0">
+                <img src="imagenes/tarjetas-emprendimiento.jpg" alt="Tarjetas de presentación y envío para emprendimientos" loading="lazy">
+                <span class="catalog-tag destello-target">Papelería</span>
+              </div>
+              <div class="catalog-item-info">
+                <h3>Kit de Packaging Marca</h3>
+                <p>Tarjetas "¡Hola llegué!" y "¿Me etiquetas?" para fidelizar clientas.</p>
+              </div>
+            </article>
+
+            <article class="catalog-item animate-card" data-categoria="papeleria regalos" data-title="calendarios 2027 bolsillo personalizados frases">
+              <div class="catalog-img-wrap foto-tour" tabindex="0">
+                <img src="imagenes/calendarios-personalizados.jpg" alt="Mini calendarios 2027 personalizados" loading="lazy">
+                <span class="catalog-tag destello-target">Regalos</span>
+              </div>
+              <div class="catalog-item-info">
+                <h3>Mini Calendarios 2027</h3>
+                <p>Calendarios de bolsillo con frases positivas y marca personal.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <p class="empty-catalog-msg" id="emptyCatalogMsg" hidden>No encontramos productos con ese término. Prueba buscando "agenda", "stickers", "tote" o "tarjetas".</p>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN 5: BLOG, NOTICIAS & OPINIONES
+         ========================================== -->
+    <section class="blog-section" id="blog">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">Artículos, noticias &amp; opiniones</span>
+          <h2 class="section-title">INSPIRACIÓN &amp; BLOG</h2>
+          <p class="section-subtitle">Ideas para organizar tu rutina, potenciar tu emprendimiento y regalar con intención.</p>
+        </div>
+
+        <div class="blog-three-grid">
+          <article class="blog-card animate-card">
+            <div class="blog-img-wrap foto-tour" tabindex="0">
+              <img src="imagenes/agenda-personalizada.jpg" alt="Cómo organizar tu agenda personalizada" loading="lazy">
+            </div>
+            <div class="blog-body">
+              <span class="blog-meta">Artículos &bull; Organización</span>
+              <h3 class="blog-title">5 ideas para personalizar tu agenda 2026</h3>
+              <p class="blog-excerpt">Elige paletas, stickers y separadores para mantener tus metas claras todo el año.</p>
+              <button type="button" class="blog-read-btn" data-article="0">Leer artículo &rarr;</button>
+            </div>
+          </article>
+
+          <article class="blog-card animate-card">
+            <div class="blog-img-wrap foto-tour" tabindex="0">
+              <img src="imagenes/tarjetas-emprendimiento.jpg" alt="Tarjetas de agradecimiento para emprendimientos" loading="lazy">
+            </div>
+            <div class="blog-body">
+              <span class="blog-meta">Noticias &bull; Emprendimientos</span>
+              <h3 class="blog-title">Por qué las tarjetas de agradecimiento fidelizan</h3>
+              <p class="blog-excerpt">Un mensaje bonito al abrir un paquete convierte una compra común en una experiencia memorable.</p>
+              <button type="button" class="blog-read-btn" data-article="1">Leer artículo &rarr;</button>
+            </div>
+          </article>
+
+          <article class="blog-card animate-card">
+            <div class="blog-img-wrap foto-tour" tabindex="0">
+              <img src="imagenes/regalo-detalle-mama.jpg" alt="Detalles creativos para ocasiones especiales" loading="lazy">
+            </div>
+            <div class="blog-body">
+              <span class="blog-meta">Inspiración &bull; Regalos</span>
+              <h3 class="blog-title">Detalles personalizados que dejan huella</h3>
+              <p class="blog-excerpt">Guía rápida para armar obsequios creativos combinando papelería, frases y accesorios.</p>
+              <button type="button" class="blog-read-btn" data-article="2">Leer artículo &rarr;</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Opiniones -->
+        <div class="reviews-wrapper">
+          <h3 class="reviews-heading">Opiniones de nuestra comunidad</h3>
+          <div class="reviews-three-grid">
+            <blockquote class="review-card animate-card">
+              <p class="review-stars" aria-label="5 de 5 estrellas">★★★★★</p>
+              <p class="review-quote">“Mi agenda 2026 quedó exactamente como la soñé, el acabado de la tapa y el anillado son hermosos.”</p>
+              <footer class="review-author">— Camila R., Estudiante universitaria</footer>
+            </blockquote>
+
+            <blockquote class="review-card animate-card">
+              <p class="review-stars" aria-label="5 de 5 estrellas">★★★★★</p>
+              <p class="review-quote">“Pedí tarjetas de agradecimiento y stickers para mis envíos y todas mis clientas me preguntan dónde los hice.”</p>
+              <footer class="review-author">— Sofía M., Emprendedora</footer>
+            </blockquote>
+
+            <blockquote class="review-card animate-card">
+              <p class="review-stars" aria-label="5 de 5 estrellas">★★★★★</p>
+              <p class="review-quote">“Las tote bags y los detallitos para regalar tienen una calidad increíble y el trato por Instagram es súper atento.”</p>
+              <footer class="review-author">— Valeria T., Cliente frecuente</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN 6: CONTACTO (DISEÑO POSTAL CREATIVA + CANALES DIRECTOS)
+         Estructura totalmente renovada frente al ejemplo base
+         ========================================== -->
+    <section class="contacto-postal-section" id="contacto">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">Instagram &bull; Pedido Web &bull; Ubicación</span>
+          <h2 class="section-title">CONTACTO &amp; PEDIDOS</h2>
+          <p class="section-subtitle">Escríbenos por Instagram o completa nuestra hoja de pedido personalizado.</p>
+        </div>
+
+        <!-- Franja superior de 3 canales directos (Instagram, Mensaje Directo, Ubicación) -->
+        <div class="contact-channels-strip">
+          <a href="https://www.instagram.com/tintapapel.yco" target="_blank" rel="noopener noreferrer" class="channel-card animate-card">
+            <span class="channel-icon" aria-hidden="true">📸</span>
+            <div class="channel-text">
+              <span class="channel-kicker">Instagram oficial</span>
+              <strong>@tintapapel.yco</strong>
+              <span class="channel-meta">Mira diseños nuevos todos los días &nearr;</span>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/tintapapel.yco" target="_blank" rel="noopener noreferrer" class="channel-card animate-card">
+            <span class="channel-icon" aria-hidden="true">💌</span>
+            <div class="channel-text">
+              <span class="channel-kicker">Cotizaciones por DM</span>
+              <strong>Mensaje directo en IG</strong>
+              <span class="channel-meta">Respondemos tus consultas y pedidos por Instagram</span>
+            </div>
+          </a>
+
+          <div class="channel-card animate-card">
+            <span class="channel-icon" aria-hidden="true">📍</span>
+            <div class="channel-text">
+              <span class="channel-kicker">Ubicación &amp; Envíos</span>
+              <strong>Taller Creativo Perú</strong>
+              <span class="channel-meta">Entregas coordinadas y envíos a todo el país</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hoja Postal de Pedido Personalizado (diseño horizontal enmarcado estilo papelería) -->
+        <div class="postcard-order-shell animate-card">
+          <!-- Lado izquierdo de la postal: Guía en 3 pasos + sello -->
+          <div class="postcard-guide-side">
+            <div class="postcard-stamp-badge">
+              <span>TINTA, PAPEL &amp; CO.</span>
+              <small>PEDIDO A MEDIDA</small>
+            </div>
+
+            <h3 class="postcard-title">¿Cómo armamos tu diseño?</h3>
+            <p class="postcard-intro">Nuestro recorrido toma menos de 5 pasos para que recibas exactamente lo que imaginaste:</p>
+
+            <ol class="order-steps-list">
+              <li>
+                <span class="step-num">1</span>
+                <div>
+                  <strong>Cuéntanos tu idea</strong>
+                  <p>Elige el producto, cantidad y colores o temática favorita.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div>
+                  <strong>Preparamos tu muestra</strong>
+                  <p>Te enviamos una vista previa digital antes de imprimir.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div>
+                  <strong>Producción y envío</strong>
+                  <p>Empacamos tu papelería con cariño y coordinamos la entrega.</p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="postcard-mini-preview">
+              <img src="imagenes/stickers-tarjetas.jpg" alt="Stickers y tarjetas de Tinta, Papel & Co." loading="lazy">
+              <span>Cada detalle con significado ✨</span>
+            </div>
+          </div>
+
+          <!-- Lado derecho de la postal: Formulario compacto en 2 columnas -->
+          <div class="postcard-form-side">
+            <form class="stationery-form" id="contactForm" novalidate>
+              <div class="form-row-two">
+                <div class="form-group">
+                  <label for="nombre" class="form-label">Nombre completo *</label>
+                  <input type="text" id="nombre" name="nombre" class="form-input" placeholder="Ej. Camila Rojas" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="instagramUser" class="form-label">Usuario de Instagram (opcional)</label>
+                  <input type="text" id="instagramUser" name="instagramUser" class="form-input" placeholder="@tuusuario">
+                </div>
+              </div>
+
+              <div class="form-row-two">
+                <div class="form-group">
+                  <label for="correo" class="form-label">Correo electrónico *</label>
+                  <input type="email" id="correo" name="correo" class="form-input" placeholder="tucorreo@ejemplo.com" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="productoSelect" class="form-label">Categoría de interés</label>
+                  <select id="productoSelect" name="producto" class="form-input">
+                    <option value="Cuadernos y Agendas personalizadas">Cuadernos y Agendas personalizadas</option>
+                    <option value="Stickers y Tarjetas para emprendimiento">Stickers y Tarjetas para emprendimiento</option>
+                    <option value="Tote Bags ilustradas">Tote Bags ilustradas</option>
+                    <option value="Detalles creativos y regalos">Detalles creativos y regalos</option>
+                    <option value="Pack Estudiante / Emprendedora">Pack Estudiante / Emprendedora</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="mensaje" class="form-label">Detalles de tu personalización *</label>
+                <textarea id="mensaje" name="mensaje" rows="4" class="form-input form-textarea" placeholder="Indícanos cantidad, temática, nombre para portada, colores o fecha en la que lo necesitas..." required></textarea>
+              </div>
+
+              <div class="postcard-actions-row">
+                <button type="submit" class="btn-pill-primary">Enviar solicitud de pedido</button>
+                <a href="https://www.instagram.com/tintapapel.yco" target="_blank" rel="noopener noreferrer" class="btn-pill-outline">Escribir por Instagram</a>
+              </div>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <span class="footer-logo-pill">tinta, papel &amp; co.</span>
+        <p class="footer-copy">&copy; 2026 Tinta, Papel &amp; Co. &bull; Papelería creativa y personalizada.</p>
+      </div>
+
+      <ul class="footer-nav">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       MODAL DETALLE DE PRODUCTO / BLOG
+       ========================================== -->
+  <div class="modal-backdrop" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Cerrar ventana">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-img-wrap">
+          <img id="modalImg" src="imagenes/agenda-personalizada.jpg" alt="">
+        </div>
+        <div class="modal-body">
+          <span class="modal-tag" id="modalTag">Categoría</span>
+          <h3 class="modal-title" id="modalTitle">Título del producto</h3>
+          <p class="modal-price" id="modalPrice"></p>
+          <p class="modal-desc" id="modalDesc"></p>
+
+          <div class="modal-custom-field" id="modalCustomWrap">
+            <label for="modalCustomNote" class="form-label">Nota de personalización (opcional)</label>
+            <input type="text" id="modalCustomNote" class="form-input" placeholder="Ej. Nombre en portada, color rosa pastel...">
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn-pill-primary" id="modalAddCartBtn">Agregar al pedido</button>
+            <a href="#contacto" class="btn-pill-secondary" id="modalQuoteBtn">Cotizar ahora</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       PANEL DESLIZANTE: MI PEDIDO CREATIVO
+       ========================================== -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Resumen de mi pedido">
+    <div class="cart-drawer-header">
+      <h3>Mi Pedido Creativo</h3>
+      <button type="button" class="modal-close" id="closeCartBtn" aria-label="Cerrar mi pedido">&times;</button>
+    </div>
+
+    <div class="cart-items-list" id="cartItemsList">
+      <p class="cart-empty-state">Aún no agregaste productos. Explora el catálogo y toca <strong>+</strong> para armar tu pedido.</p>
+    </div>
+
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Total estimado</span>
+        <strong id="cartTotal">S/ 0.00</strong>
+      </div>
+      <button type="button" class="btn-pill-primary btn-full" id="checkoutToFormBtn">Continuar al formulario</button>
+    </div>
+  </aside>
+  <div class="drawer-overlay" id="drawerOverlay" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
